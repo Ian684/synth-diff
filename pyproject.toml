@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synth-diff"
+version = "0.1.0"
+description = "Zero-dependency FPGA PPA regression aggregator merging util-budget, sta-digest, and pwr-budget reports"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+synth-diff = "synth_diff.cli:main"

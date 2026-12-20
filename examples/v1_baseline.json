@@ -1,0 +1,14 @@
+{
+  "label": "v1_baseline",
+  "LUT": 18420,
+  "FF": 21300,
+  "BRAM": 32,
+  "DSP": 64,
+  "worst_slack_ns": 0.412,
+  "wns_ns": 0.0,
+  "tns_ns": 0.0,
+  "violated_paths": 0,
+  "total_mw": 1482.0,
+  "dynamic_mw": 1335.0,
+  "static_mw": 147.0
+}

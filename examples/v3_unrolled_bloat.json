@@ -1,0 +1,14 @@
+{
+  "label": "v3_unrolled_bloat",
+  "LUT": 26900,
+  "FF": 31200,
+  "BRAM": 44,
+  "DSP": 128,
+  "worst_slack_ns": -0.320,
+  "wns_ns": -0.320,
+  "tns_ns": -1.850,
+  "violated_paths": 4,
+  "total_mw": 1845.0,
+  "dynamic_mw": 1688.0,
+  "static_mw": 157.0
+}

@@ -1,0 +1,14 @@
+{
+  "label": "v2_pipelined",
+  "LUT": 17650,
+  "FF": 23800,
+  "BRAM": 30,
+  "DSP": 64,
+  "worst_slack_ns": 0.685,
+  "wns_ns": 0.0,
+  "tns_ns": 0.0,
+  "violated_paths": 0,
+  "total_mw": 1390.0,
+  "dynamic_mw": 1245.0,
+  "static_mw": 145.0
+}
